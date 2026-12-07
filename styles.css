@@ -95,7 +95,6 @@ h3 { font-size: 20px; font-weight: 650; letter-spacing: -0.01em; }
 }
 .button.primary { background: var(--accent); color: #FFFFFF; }
 .button.secondary { background: var(--raised); color: var(--text); border-color: var(--hair); }
-.button[aria-disabled="true"] { cursor: default; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
 
 /* Hero */
